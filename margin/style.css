@@ -1,0 +1,14 @@
+@charset 'UTF-8';
+.margin{
+    width:200px;
+    background: red;
+    
+}
+.hello{
+    width: 300px;
+    margin: 50px auto;
+    height: 200px;
+    padding: 20px;
+    text-align: center;
+    background: #ccc;
+}
